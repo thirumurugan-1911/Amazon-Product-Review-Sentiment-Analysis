@@ -1,0 +1,21 @@
+review_id,review_text,sentiment
+1,"The product quality is excellent. I really love this product!",positive
+2,"Very poor quality. The product stopped working after two days.",negative
+3,"Best purchase I've made this year. Highly recommended!",positive
+4,"Terrible experience. Do not buy this product.",negative
+5,"Great value for money. Works perfectly as described.",positive
+6,"Waste of money. Broke within a week of use.",negative
+7,"Average product. Nothing special but does the job.",neutral
+8,"Shipping was fast and the product was well packaged.",positive
+9,"Received a defective item. Very disappointed.",negative
+10,"Good product for the price. Would buy again.",positive
+11,"Quality issues expected at this price point.",negative
+12,"I love this product! Works great every day.",positive
+13,"Not happy with the purchase. Poor build quality.",negative
+14,"Decent product. Arrived on time and works well.",positive
+15,"Total waste of money. Avoid this product.",negative
+16,"Functional product. Nothing amazing but reliable.",positive
+17,"Poor customer service. Would not buy again.",negative
+18,"Great product! My kids love it.",positive
+19,"Cheaply made. Felt broken out of the box.",negative
+20,"Would recommend to friends and family.",positive
