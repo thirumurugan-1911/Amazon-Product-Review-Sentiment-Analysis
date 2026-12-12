@@ -232,14 +232,14 @@ The model provides prediction confidence (probability) for both Negative and Pos
 - Aspect-based sentiment analysis
 - Real-time review monitoring dashboard
 
-## Author Information
+## 👤 Author Information
 
-**Project**: Amazon Product Review Sentiment Analysis  
-**Week**: 3 Internship Project  
-**Developer**: Machine Learning Engineering Team  
-**Status**: Complete and functional  
+**Name:** Thirumurugan B  
+**GitHub:** https://github.com/thirumurugan-1911  
+**LinkedIn:** https://www.linkedin.com/in/thirumurugan-b-302800380                                                                                          
+**Email:** thiru191127@gmail.com  
 
-**GitHub**: https://github.com/your-username/amazon-review-sentiment-analysis
+---
 
 ## License
 
